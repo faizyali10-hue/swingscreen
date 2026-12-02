@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-12-02T08:11:48.948585+00:00",
+  "config": {
+    "rsiEntryTrigger": 50,
+    "rsiOversoldFloor": 20,
+    "weeklyRsiMin": 60,
+    "monthlyRsiMin": 60,
+    "emaTrend": 200,
+    "emaFast": 20,
+    "minAvgTurnoverCr": 5
+  },
+  "universeSize": 391,
+  "resultsCount": 1,
+  "results": [
+    {
+      "symbol": "ADANIPORTS",
+      "close": 1915.2,
+      "dailyRsi": 57.3,
+      "weeklyRsi": 62.5,
+      "monthlyRsi": 70.0,
+      "ema20": 1884.64,
+      "ema200": 1710.32,
+      "stopLoss": 1836.37,
+      "target3R": 2151.69,
+      "avgTurnoverCr": 560.8
+    }
+  ],
+  "errorCount": 0
+}
