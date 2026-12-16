@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:53:42.582578+00:00",
+  "generatedAt": "2026-12-16T04:50:40.016254+00:00",
   "config": {
     "rsiEntryTrigger": 50,
     "rsiOversoldFloor": 20,
@@ -13,16 +13,16 @@
   "resultsCount": 1,
   "results": [
     {
-      "symbol": "EMCURE",
-      "close": 2225.9,
-      "dailyRsi": 53.0,
-      "weeklyRsi": 63.1,
-      "monthlyRsi": 74.1,
-      "ema20": 2223.36,
-      "ema200": 1867.36,
-      "stopLoss": 2155.37,
-      "target3R": 2437.49,
-      "avgTurnoverCr": 137.6
+      "symbol": "PTCIL",
+      "close": 25545.0,
+      "dailyRsi": 54.2,
+      "weeklyRsi": 62.5,
+      "monthlyRsi": 78.3,
+      "ema20": 25114.04,
+      "ema200": 20950.21,
+      "stopLoss": 22268.1,
+      "target3R": 35375.7,
+      "avgTurnoverCr": 90.9
     }
   ],
   "errorCount": 0

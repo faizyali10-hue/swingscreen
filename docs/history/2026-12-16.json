@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-12-16T04:50:40.016254+00:00",
+  "config": {
+    "rsiEntryTrigger": 50,
+    "rsiOversoldFloor": 20,
+    "weeklyRsiMin": 60,
+    "monthlyRsiMin": 60,
+    "emaTrend": 200,
+    "emaFast": 20,
+    "minAvgTurnoverCr": 5
+  },
+  "universeSize": 391,
+  "resultsCount": 1,
+  "results": [
+    {
+      "symbol": "PTCIL",
+      "close": 25545.0,
+      "dailyRsi": 54.2,
+      "weeklyRsi": 62.5,
+      "monthlyRsi": 78.3,
+      "ema20": 25114.04,
+      "ema200": 20950.21,
+      "stopLoss": 22268.1,
+      "target3R": 35375.7,
+      "avgTurnoverCr": 90.9
+    }
+  ],
+  "errorCount": 0
+}
