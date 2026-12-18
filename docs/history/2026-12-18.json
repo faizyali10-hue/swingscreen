@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2026-12-18T16:28:01.625608+00:00",
+  "config": {
+    "rsiEntryTrigger": 50,
+    "rsiOversoldFloor": 20,
+    "weeklyRsiMin": 60,
+    "monthlyRsiMin": 60,
+    "emaTrend": 200,
+    "emaFast": 20,
+    "minAvgTurnoverCr": 5
+  },
+  "universeSize": 391,
+  "resultsCount": 1,
+  "results": [
+    {
+      "symbol": "PERSISTENT",
+      "close": 6429.0,
+      "dailyRsi": 59.0,
+      "weeklyRsi": 67.4,
+      "monthlyRsi": 62.8,
+      "ema20": 6264.08,
+      "ema200": 5631.1,
+      "stopLoss": 6114.27,
+      "target3R": 7373.19,
+      "avgTurnoverCr": 340.2
+    }
+  ],
+  "errorCount": 0
+}
