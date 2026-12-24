@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T17:31:14.648877+00:00",
+  "generatedAt": "2026-12-24T17:25:16.317479+00:00",
   "config": {
     "rsiEntryTrigger": 50,
     "rsiOversoldFloor": 20,
@@ -10,44 +10,7 @@
     "minAvgTurnoverCr": 5
   },
   "universeSize": 391,
-  "resultsCount": 3,
-  "results": [
-    {
-      "symbol": "CPPLUS",
-      "close": 4434.0,
-      "dailyRsi": 56.5,
-      "weeklyRsi": 66.8,
-      "monthlyRsi": 90.5,
-      "ema20": 4316.95,
-      "ema200": 3383.19,
-      "stopLoss": 4129.35,
-      "target3R": 5347.95,
-      "avgTurnoverCr": 80.7
-    },
-    {
-      "symbol": "ABDL",
-      "close": 841.3,
-      "dailyRsi": 57.4,
-      "weeklyRsi": 65.4,
-      "monthlyRsi": 73.2,
-      "ema20": 816.86,
-      "ema200": 661.82,
-      "stopLoss": 764.41,
-      "target3R": 1071.97,
-      "avgTurnoverCr": 48.9
-    },
-    {
-      "symbol": "PHOENIXLTD",
-      "close": 2300.0,
-      "dailyRsi": 57.1,
-      "weeklyRsi": 64.9,
-      "monthlyRsi": 73.6,
-      "ema20": 2251.45,
-      "ema200": 1959.74,
-      "stopLoss": 2154.57,
-      "target3R": 2736.29,
-      "avgTurnoverCr": 172.1
-    }
-  ],
+  "resultsCount": 0,
+  "results": [],
   "errorCount": 0
 }
