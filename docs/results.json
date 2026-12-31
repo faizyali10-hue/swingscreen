@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T22:57:12.366252+00:00",
+  "generatedAt": "2026-12-31T18:01:47.599460+00:00",
   "config": {
     "rsiEntryTrigger": 50,
     "rsiOversoldFloor": 20,
@@ -10,7 +10,56 @@
     "minAvgTurnoverCr": 5
   },
   "universeSize": 391,
-  "resultsCount": 0,
-  "results": [],
+  "resultsCount": 4,
+  "results": [
+    {
+      "symbol": "DLF",
+      "close": 788.15,
+      "dailyRsi": 53.3,
+      "weeklyRsi": 65.7,
+      "monthlyRsi": 63.8,
+      "ema20": 785.84,
+      "ema200": 694.68,
+      "stopLoss": 764.21,
+      "target3R": 859.97,
+      "avgTurnoverCr": 173.1
+    },
+    {
+      "symbol": "VIJAYA",
+      "close": 1595.1,
+      "dailyRsi": 54.5,
+      "weeklyRsi": 61.5,
+      "monthlyRsi": 71.3,
+      "ema20": 1569.85,
+      "ema200": 1376.14,
+      "stopLoss": 1500.16,
+      "target3R": 1879.92,
+      "avgTurnoverCr": 18.1
+    },
+    {
+      "symbol": "LALPATHLAB",
+      "close": 1980.2,
+      "dailyRsi": 50.9,
+      "weeklyRsi": 60.6,
+      "monthlyRsi": 63.7,
+      "ema20": 1975.13,
+      "ema200": 1802.36,
+      "stopLoss": 1896.97,
+      "target3R": 2229.89,
+      "avgTurnoverCr": 63.2
+    },
+    {
+      "symbol": "EIHOTEL",
+      "close": 352.05,
+      "dailyRsi": 53.8,
+      "weeklyRsi": 60.1,
+      "monthlyRsi": 61.6,
+      "ema20": 350.53,
+      "ema200": 324.91,
+      "stopLoss": 336.71,
+      "target3R": 398.07,
+      "avgTurnoverCr": 20.7
+    }
+  ],
   "errorCount": 0
 }
