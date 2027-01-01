@@ -1,0 +1,29 @@
+{
+  "generatedAt": "2027-01-01T18:26:50.937695+00:00",
+  "config": {
+    "rsiEntryTrigger": 50,
+    "rsiOversoldFloor": 20,
+    "weeklyRsiMin": 60,
+    "monthlyRsiMin": 60,
+    "emaTrend": 200,
+    "emaFast": 20,
+    "minAvgTurnoverCr": 5
+  },
+  "universeSize": 391,
+  "resultsCount": 1,
+  "results": [
+    {
+      "symbol": "ASAHIINDIA",
+      "close": 1168.8,
+      "dailyRsi": 53.0,
+      "weeklyRsi": 66.7,
+      "monthlyRsi": 68.6,
+      "ema20": 1164.07,
+      "ema200": 989.41,
+      "stopLoss": 1115.49,
+      "target3R": 1328.73,
+      "avgTurnoverCr": 11.0
+    }
+  ],
+  "errorCount": 0
+}
